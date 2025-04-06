@@ -3,4 +3,12 @@ Welcome to the Python_AudioLogger wiki!
 # About:
 Logs USB microphone audio input stream and allows calibration to 94dB. Detects dBA noise peaks. A-Weighting filter used from ([https://github.com/endolith/waveform-analysis](https://github.com/endolith/waveform-analysis)). Logs noise events in local wave files upon occurrence. Timestpam in filename as well as dbA Peak value.
 
-# Devices used to develop this application:
+## Devices used to develop this application:
+
+* Behringer USB Audio Interface : UMC U-Phoria UMC204HD, sampling frequency = 48000Hz
+* Behringer ECM8000 measurement microphone.
+> It has a Linear transfer function 
+> It is Condenser Microphone and needs 48 Phantom power which is provided by the USB audio interface.
+> it is extremely affordable
+> microphone stand with mechanical decoupling
+> Microphone calibration device, which produces 94dB at 1000Hz. Using the calibrator, you are able to rely on the dbA values that you measure. You can by a calibrator for a non-professional use case via Chinese online sellers for about 100€. Which is within an acceptable price range for hobby purpose.
