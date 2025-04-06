@@ -5,13 +5,25 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 
 ## Devices used to develop this application:
 
-* Behringer USB Audio Interface : UMC U-Phoria UMC204HD, sampling frequency = 48000Hz
-* Behringer ECM8000 measurement microphone.
-![](https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0486.JPG)
+### Behringer USB Audio Interface 
+<img src="https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0485.JPG" height="400" />
 
-> It has a Linear transfer function 
-> It is Condenser Microphone and needs 48 Phantom power which is provided by the USB audio interface.
-> it is extremely affordable
-* microphone stand with mechanical decoupling
-* Microphone calibration device, which produces 94dB at 1000Hz. 
+> UMC U-Phoria UMC204HD, sampling frequency = 48000Hz
+
+### Behringer ECM8000 measurement microphone and microphone stand with mechanical decoupling
+<img src="https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0486.JPG" height="400" />
+
+> The microphone has a linear transfer function 
+> It is a condenser microphone and needs 48 Phantom power which is provided by the USB audio interface.
+> It is extremely affordable
+
+
+### Microphone calibration device
+<img src="https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0490.JPG" height="400" />
+
+> The calibrator  produces 94dB at 1000Hz. 
+
+<img src="https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0495.JPG" height="400" />
+
+> The calibrator  produces 94dB at 1000Hz. 
 > Using the calibrator, you are able to rely on the dbA values that you measure. You can by a calibrator for a non-professional use case via Chinese online sellers for about 100€. Which is within an acceptable price range for hobby purpose.
