@@ -7,6 +7,7 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 
 * Behringer USB Audio Interface : UMC U-Phoria UMC204HD, sampling frequency = 48000Hz
 * Behringer ECM8000 measurement microphone.
+
 > It has a Linear transfer function 
 > It is Condenser Microphone and needs 48 Phantom power which is provided by the USB audio interface.
 > it is extremely affordable
