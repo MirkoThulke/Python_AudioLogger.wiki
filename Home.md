@@ -10,5 +10,5 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 > It has a Linear transfer function 
 > It is Condenser Microphone and needs 48 Phantom power which is provided by the USB audio interface.
 > it is extremely affordable
-> microphone stand with mechanical decoupling
-> Microphone calibration device, which produces 94dB at 1000Hz. Using the calibrator, you are able to rely on the dbA values that you measure. You can by a calibrator for a non-professional use case via Chinese online sellers for about 100€. Which is within an acceptable price range for hobby purpose.
+* microphone stand with mechanical decoupling
+* Microphone calibration device, which produces 94dB at 1000Hz. Using the calibrator, you are able to rely on the dbA values that you measure. You can by a calibrator for a non-professional use case via Chinese online sellers for about 100€. Which is within an acceptable price range for hobby purpose.
