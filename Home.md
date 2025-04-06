@@ -5,12 +5,13 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 
 ## Devices used to develop this application:
 
-### Behringer USB Audio Interface 
+### Behringer&trade; USB Audio Interface 
 <img src="https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0485.JPG" height="400" />
 
-> UMC U-Phoria UMC204HD, sampling frequency = 48000Hz
+> UMC U-Phoria&trade; UMC204HD, sampling frequency = 48000Hz.
+> Other USB interfaces are on the market with similar specs.
 
-### Behringer ECM8000 measurement microphone and microphone stand with mechanical decoupling
+### Behringer&trade; ECM8000 measurement microphone and microphone stand with mechanical decoupling
 <img src="https://github.com/MirkoThulke/Python_AudioLogger/blob/master/_pictures/DSC_0486.JPG" height="400" />
 
 > The microphone has a linear transfer function 
