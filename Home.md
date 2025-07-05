@@ -28,3 +28,10 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 
 > The calibrator  produces 94dB at 1000Hz. 
 > Using the calibrator, you are able to rely on the dbA values that you measure. You can by a calibrator for a non-professional use case via Chinese online sellers for about 100€. Which is within an acceptable price range for hobby purpose.
+
+
+### Software development process
+> The python Code is tested by unit, integration and smoke test cases
+> The local python setup (packages, pip version)
+> The testcases can be run with a local Jenkins pipeline script (_jenkins.txt_), which is provided
+> installed python packages are archieved in the _requirement.txt_ file.
