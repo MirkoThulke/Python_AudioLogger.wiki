@@ -35,3 +35,5 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 > The local python setup (packages, pip version)
 > The testcases can be run with a local Jenkins pipeline script (_jenkins.txt_), which is provided
 > installed python packages are archieved in the _requirement.txt_ file.
+
+![image](https://github.com/user-attachments/assets/24799e34-9884-44f0-9234-2311513b6d11)
