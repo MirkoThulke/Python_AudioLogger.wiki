@@ -40,4 +40,6 @@ Logs USB microphone audio input stream and allows calibration to 94dB. Detects d
 
 ![image](https://github.com/user-attachments/assets/24799e34-9884-44f0-9234-2311513b6d11)
 
+![image](https://github.com/user-attachments/assets/cf50aea3-dfc0-440e-85b6-2cf7c4832ddf)
+
 ***
